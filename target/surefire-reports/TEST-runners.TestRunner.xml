@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runners.TestRunner" time="45.769" tests="13" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Bilal\eclipse-workspace\GroceryStoreApiAutomation\target\test-classes;C:\Users\Bilal\eclipse-workspace\GroceryStoreApiAutomation\target\classes;C:\Users\Bilal\.m2\repository\io\rest-assured\rest-assured\5.5.0\rest-assured-5.5.0.jar;C:\Users\Bilal\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\Bilal\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\Bilal\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Bilal\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Bilal\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Bilal\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Bilal\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Bilal\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Bilal\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Bilal\.m2\repository\io\rest-assured\json-path\5.5.0\json-path-5.5.0.jar;C:\Users\Bilal\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\Bilal\.m2\repository\io\rest-assured\rest-assured-common\5.5.0\rest-assured-common-5.5.0.jar;C:\Users\Bilal\.m2\repository\io\rest-assured\xml-path\5.5.0\xml-path-5.5.0.jar;C:\Users\Bilal\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\Bilal\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Bilal\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Bilal\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Bilal\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Bilal\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-testng\7.18.1\cucumber-testng-7.18.1.jar;C:\Users\Bilal\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.1\jackson-databind-2.21.1.jar;C:\Users\Bilal\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\Bilal\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.1\jackson-core-2.21.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Karachi"/>
+    <property name="user.country.format" value="PK"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-24\bin"/>
+    <property name="sun.java.command" value="C:\Users\Bilal\AppData\Local\Temp\surefire13854013553285186734\surefirebooter-20260308161933422_3.jar C:\Users\Bilal\AppData\Local\Temp\surefire13854013553285186734 2026-03-08T16-19-33_223-jvmRun1 surefire-20260308161933422_1tmp surefire_0-20260308161933422_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Bilal\eclipse-workspace\GroceryStoreApiAutomation\target\test-classes;C:\Users\Bilal\eclipse-workspace\GroceryStoreApiAutomation\target\classes;C:\Users\Bilal\.m2\repository\io\rest-assured\rest-assured\5.5.0\rest-assured-5.5.0.jar;C:\Users\Bilal\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\Bilal\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\Bilal\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Bilal\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Bilal\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Bilal\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Bilal\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Bilal\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Bilal\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Bilal\.m2\repository\io\rest-assured\json-path\5.5.0\json-path-5.5.0.jar;C:\Users\Bilal\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\Bilal\.m2\repository\io\rest-assured\rest-assured-common\5.5.0\rest-assured-common-5.5.0.jar;C:\Users\Bilal\.m2\repository\io\rest-assured\xml-path\5.5.0\xml-path-5.5.0.jar;C:\Users\Bilal\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\Bilal\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Bilal\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Bilal\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Bilal\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\Bilal\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\Bilal\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Bilal\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Bilal\.m2\repository\io\cucumber\cucumber-testng\7.18.1\cucumber-testng-7.18.1.jar;C:\Users\Bilal\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.1\jackson-databind-2.21.1.jar;C:\Users\Bilal\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\Bilal\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.1\jackson-core-2.21.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Bilal"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-24"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Bilal\eclipse-workspace\GroceryStoreApiAutomation"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Bilal\AppData\Local\Temp\surefire13854013553285186734\surefirebooter-20260308161933422_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.1+9-30"/>
+    <property name="user.name" value="Bilal"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Bilal\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Bilal\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.1"/>
+    <property name="user.dir" value="C:\Users\Bilal\eclipse-workspace\GroceryStoreApiAutomation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-24\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Users/Bilal/OneDrive/Desktop/Eclips/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412/jre/bin/server;C:/Users/Bilal/OneDrive/Desktop/Eclips/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-24\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\nodejs\;C:\Program Files\nodejs;C:\Program Files\Apache\apache-maven-3.9.11\bin;%JAVA_HOME%\bin;C:\strawberry\c\bin;C:\strawberry\perl\bin;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Program Files\Git\cmd;C:\Users\Bilal\AppData\Local\Microsoft\WindowsApps;C:\Users\Bilal\.dotnet\tools;C:\Users\Bilal\AppData\Roaming\npm;C:\Users\Bilal\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Bilal\OneDrive\Desktop\Eclips\eclipse;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="24.0.1+9-30"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Verify API status&quot;, &quot;Grocery Store API Automation&quot;](1)" classname="runners.TestRunner" time="2.982">
+    <system-out><![CDATA[
+Scenario: Verify API status                            # src/test/resources/features/groceryStore.feature:6
+  Given the Grocery Store API is available             # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  When the user sends a GET request to status endpoint # stepdefinitions.GrocerySteps.the_user_sends_a_get_request_to_status_endpoint()
+  Then the response status code should be 200          # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Get all products and single product&quot;, &quot;Grocery Store API Automation&quot;](2)" classname="runners.TestRunner" time="3.301">
+    <system-out><![CDATA[
+Scenario: Get all products and single product             # src/test/resources/features/groceryStore.feature:10
+  Given the Grocery Store API is available                # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  When the user sends a GET request to get all products   # stepdefinitions.GrocerySteps.the_user_sends_a_get_request_to_get_all_products()
+  Then the response status code should be 200             # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+  And the products list should not be empty               # stepdefinitions.GrocerySteps.the_products_list_should_not_be_empty()
+  And the first product id should be stored               # stepdefinitions.GrocerySteps.the_first_product_id_should_be_stored()
+  When the user sends a GET request to get single product # stepdefinitions.GrocerySteps.the_user_sends_a_get_request_to_get_single_product()
+  Then the response status code should be 200             # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Create cart and get cart&quot;, &quot;Grocery Store API Automation&quot;](3)" classname="runners.TestRunner" time="2.229">
+    <system-out><![CDATA[
+Scenario: Create cart and get cart            # src/test/resources/features/groceryStore.feature:18
+  Given the Grocery Store API is available    # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  When the user creates a new cart            # stepdefinitions.GrocerySteps.the_user_creates_a_new_cart()
+  Then the response status code should be 201 # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+  And the cart id should be generated         # stepdefinitions.GrocerySteps.the_cart_id_should_be_generated()
+  When the user gets the created cart         # stepdefinitions.GrocerySteps.the_user_gets_the_created_cart()
+  Then the response status code should be 200 # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Add item to cart and get cart items&quot;, &quot;Grocery Store API Automation&quot;](4)" classname="runners.TestRunner" time="3.306">
+    <system-out><![CDATA[
+Scenario: Add item to cart and get cart items        # src/test/resources/features/groceryStore.feature:25
+  Given the Grocery Store API is available           # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  When the user creates a new cart                   # stepdefinitions.GrocerySteps.the_user_creates_a_new_cart()
+  And the user adds product with id 4646 to the cart # stepdefinitions.GrocerySteps.the_user_adds_product_with_id_to_the_cart(java.lang.Integer)
+  Then the response status code should be 201        # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+  And the item id should be generated                # stepdefinitions.GrocerySteps.the_item_id_should_be_generated()
+  When the user gets cart items                      # stepdefinitions.GrocerySteps.the_user_gets_cart_items()
+  Then the response status code should be 200        # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Update quantity in cart&quot;, &quot;Grocery Store API Automation&quot;](5)" classname="runners.TestRunner" time="2.643">
+    <system-out><![CDATA[
+Scenario: Update quantity in cart                    # src/test/resources/features/groceryStore.feature:33
+  Given the Grocery Store API is available           # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  When the user creates a new cart                   # stepdefinitions.GrocerySteps.the_user_creates_a_new_cart()
+  And the user adds product with id 4646 to the cart # stepdefinitions.GrocerySteps.the_user_adds_product_with_id_to_the_cart(java.lang.Integer)
+  When the user updates the item quantity to 2       # stepdefinitions.GrocerySteps.the_user_updates_the_item_quantity_to(java.lang.Integer)
+  Then the response status code should be 204        # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Replace product in cart&quot;, &quot;Grocery Store API Automation&quot;](6)" classname="runners.TestRunner" time="2.635">
+    <system-out><![CDATA[
+Scenario: Replace product in cart                                          # src/test/resources/features/groceryStore.feature:39
+  Given the Grocery Store API is available                                 # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  When the user creates a new cart                                         # stepdefinitions.GrocerySteps.the_user_creates_a_new_cart()
+  And the user adds product with id 4646 to the cart                       # stepdefinitions.GrocerySteps.the_user_adds_product_with_id_to_the_cart(java.lang.Integer)
+  When the user replaces the cart item with product id 4643 and quantity 2 # stepdefinitions.GrocerySteps.the_user_replaces_the_cart_item_with_product_id_and_quantity(java.lang.Integer,java.lang.Integer)
+  Then the response status code should be 204                              # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Delete item from cart&quot;, &quot;Grocery Store API Automation&quot;](7)" classname="runners.TestRunner" time="3.528">
+    <system-out><![CDATA[
+Scenario: Delete item from cart                      # src/test/resources/features/groceryStore.feature:45
+  Given the Grocery Store API is available           # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  When the user creates a new cart                   # stepdefinitions.GrocerySteps.the_user_creates_a_new_cart()
+  And the user adds product with id 4646 to the cart # stepdefinitions.GrocerySteps.the_user_adds_product_with_id_to_the_cart(java.lang.Integer)
+  When the user deletes the created cart item        # stepdefinitions.GrocerySteps.the_user_deletes_the_created_cart_item()
+  Then the response status code should be 204        # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Register API client&quot;, &quot;Grocery Store API Automation&quot;](8)" classname="runners.TestRunner" time="1.168">
+    <system-out><![CDATA[
+Scenario: Register API client                 # src/test/resources/features/groceryStore.feature:51
+  Given the Grocery Store API is available    # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  When the user registers a new API client    # stepdefinitions.GrocerySteps.the_user_registers_a_new_api_client()
+  Then the response status code should be 201 # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+  And the access token should be generated    # stepdefinitions.GrocerySteps.the_access_token_should_be_generated()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Create order&quot;, &quot;Grocery Store API Automation&quot;](9)" classname="runners.TestRunner" time="4.516">
+    <system-out><![CDATA[
+Scenario: Create order                         # src/test/resources/features/groceryStore.feature:56
+  Given the Grocery Store API is available     # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  Given the user has a valid access token      # stepdefinitions.GrocerySteps.the_user_has_a_valid_access_token()
+  And the user has a cart with product id 4646 # stepdefinitions.GrocerySteps.the_user_has_a_cart_with_product_id(java.lang.Integer)
+  When the user creates an order               # stepdefinitions.GrocerySteps.the_user_creates_an_order()
+  Then the response status code should be 201  # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+  And the order id should be generated         # stepdefinitions.GrocerySteps.the_order_id_should_be_generated()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Get all orders&quot;, &quot;Grocery Store API Automation&quot;](10)" classname="runners.TestRunner" time="1.858">
+    <system-out><![CDATA[
+Scenario: Get all orders                      # src/test/resources/features/groceryStore.feature:63
+  Given the Grocery Store API is available    # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  Given the user has a valid access token     # stepdefinitions.GrocerySteps.the_user_has_a_valid_access_token()
+  When the user gets all orders               # stepdefinitions.GrocerySteps.the_user_gets_all_orders()
+  Then the response status code should be 200 # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Get single order&quot;, &quot;Grocery Store API Automation&quot;](11)" classname="runners.TestRunner" time="4.763">
+    <system-out><![CDATA[
+Scenario: Get single order                    # src/test/resources/features/groceryStore.feature:68
+  Given the Grocery Store API is available    # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  Given the user has a valid access token     # stepdefinitions.GrocerySteps.the_user_has_a_valid_access_token()
+  And the user has created an order           # stepdefinitions.GrocerySteps.the_user_has_created_an_order()
+  When the user gets the created order        # stepdefinitions.GrocerySteps.the_user_gets_the_created_order()
+  Then the response status code should be 200 # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Update order&quot;, &quot;Grocery Store API Automation&quot;](12)" classname="runners.TestRunner" time="4.828">
+    <system-out><![CDATA[
+Scenario: Update order                                                  # src/test/resources/features/groceryStore.feature:74
+  Given the Grocery Store API is available                              # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  Given the user has a valid access token                               # stepdefinitions.GrocerySteps.the_user_has_a_valid_access_token()
+  And the user has created an order                                     # stepdefinitions.GrocerySteps.the_user_has_created_an_order()
+  When the user updates the created order with comment "Pickup at 2 PM" # stepdefinitions.GrocerySteps.the_user_updates_the_created_order_with_comment(java.lang.String)
+  Then the response status code should be 204                           # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Delete order&quot;, &quot;Grocery Store API Automation&quot;](13)" classname="runners.TestRunner" time="6.656">
+    <system-out><![CDATA[
+Scenario: Delete order                        # src/test/resources/features/groceryStore.feature:80
+  Given the Grocery Store API is available    # stepdefinitions.GrocerySteps.the_grocery_store_api_is_available()
+  Given the user has a valid access token     # stepdefinitions.GrocerySteps.the_user_has_a_valid_access_token()
+  And the user has created an order           # stepdefinitions.GrocerySteps.the_user_has_created_an_order()
+  When the user deletes the created order     # stepdefinitions.GrocerySteps.the_user_deletes_the_created_order()
+  Then the response status code should be 204 # stepdefinitions.GrocerySteps.the_response_status_code_should_be(java.lang.Integer)
+]]></system-out>
+  </testcase>
+</testsuite>
